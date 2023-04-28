@@ -14,8 +14,14 @@ The WHERE clause can be used after the FROM clause to add conditions to what dat
 ```SQL
 SELECT *
 FROM FOOD_NAME
-WHERE <column> <operator> <value>;
+WHERE column operator value;
 ```
+
+* `column` contains the value we want to test
+* `operator` is the type of comparison (e.g., `=`, `<`, `>`, `<=`, `>=`)
+* `value` is the value we want to match (e.g., a number)
+
+Only data where the WHERE clause is true will be retrieved.
 
 ### Exercise 2A
 ### Exercise 2B
