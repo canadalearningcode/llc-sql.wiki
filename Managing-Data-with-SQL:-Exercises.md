@@ -28,9 +28,17 @@ Only data where the WHERE clause is true will be retrieved.
 Refine the query from Exercise 1 using a `WHERE` clause to `SELECT` _only_ food with a FoodID of 5, i.e. `FoodID = 5`
 
 ### Exercise 2B
+
+Design a query to `SELECT` foods with FoodIDs up to __and including_ 7.
+
 ### Exercise 2C
+
+Design a query to `SELECT` foods in the poultry food group (`FoodGroupID = 5`), with a food source ID of 28.
+
 ### Exercise 2D
 
+Comparison operators can also be used with text, for example, using `=` to search for an exact text match (including capitalization):
+Use the condition `FoodDescription = 'Corn fritter'` to `SELECT` only the food with the description of `'Corn fritter'`
 
 ## Exercise 3: Matching text with `LIKE`
 ### Exercise 3A
