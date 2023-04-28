@@ -25,6 +25,12 @@ Only data where the WHERE clause is true will be retrieved.
 
 ### Exercise 2A
 
+Query from Exercise 1:
+```sql
+SELECT *
+FROM FOOD_NAME
+```
+
 Refine the query from Exercise 1 using a `WHERE` clause to `SELECT` _only_ food with a FoodID of 5, i.e. `FoodID = 5`
 
 ### Exercise 2B
