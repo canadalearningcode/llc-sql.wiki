@@ -7,6 +7,16 @@ FROM FOOD_NAME
 ```
 
 ## Exercise 2: `WHERE`
+
+What if we want to get only specific entries from our data?
+The WHERE clause can be used after the FROM clause to add conditions to what data is retrieved, like so:
+
+```SQL
+SELECT *
+FROM FOOD_NAME
+WHERE <column> <operator> <value>;
+```
+
 ### Exercise 2A
 ### Exercise 2B
 ### Exercise 2C
