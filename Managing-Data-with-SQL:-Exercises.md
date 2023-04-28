@@ -1,5 +1,11 @@
 ## Exercise 1: `SELECT`
 
+In SQL Online, type the following query and click "Run":
+```SQL
+SELECT *
+FROM FOOD_NAME
+```
+
 ## Exercise 2: `WHERE`
 ### Exercise 2A
 ### Exercise 2B
