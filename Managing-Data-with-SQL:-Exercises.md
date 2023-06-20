@@ -105,6 +105,7 @@ Let's get a bit more practice joining tables:
 ### Challenge 1: Critical groups
 
 Ms. Flamm Boyant, France's foremost food critic is visiting your city!
+
 She has heard of Canada's intriguing "food groups" and her request is simple. She requires:
 * A __list__ of the __food groups__ available (by name).
 * The __number__ of foods __in each group__.
@@ -118,12 +119,45 @@ She has heard of Canada's intriguing "food groups" and her request is simple. Sh
 * What 2 tables will you need to join in this query?
 
 ### Challenge 2: I want my greens!
+Brock O. Lee is adopting a new low-carb diet.
+
+*He requires foods matching the following criteria:*
+* Must be a __vegetable__.
+* Must __include the word green__ in its description.
+* Must have __less than__ 10 grams of carbs for a 100 gram portion.
+Your client wants a simple table listing all of these foods with the name of the food and the grams of carbs, __from least to most.__
 
 ### Challenge 3: Zigzag meal plan
+Amanda A. Appleton has always hated the letter "z". This unusual phobic state has now resulted in a health condition, as she suffers from a zinc deficiency!
+
+A woman her age requires __8 mg__ of zinc daily.
+
+Her doctor recommends the following treatment:
+* Eat foods providing __at least half__ the daily requirement of zinc per 100g portion
+* Eat foods __containing the letter "z"__ in their descriptions, to desensitize yourself from the phobia
+*Run a quick query to provide her with a list of suitable foods!*
 
 ### Challenge 4: No leftovers!
+Your old high school math teacher bursts through the door!
+
+He's joined an environmental organization and is convinced there's a conspiracy at play!
+
+__He needs a list of foods whose `ID` is evenly divided by their `RefuseAmount`.__
+
+You try to explain this doesn't make much sense, but he's adamant.
+
+*Note: A number is evenly divided by another when there's no remainder after division. The remainder (modulo) operator `%` can help you here.*
 
 ### Challenge 4B: Leftovers = PROFIT
+
+Your old teacher's ecstatic!
+
+__He offers to pay you $0.50 for each unit of refuse in your list, instead of your flat rate of $200.00.__
+
+You're not sure if he's trying to short-change you or if he's truly lost his mind.
+
+*Adjust your query to calculate your pay and find out!*
+
 
 
 
