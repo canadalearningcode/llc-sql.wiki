@@ -36,7 +36,7 @@ FROM FOOD_NAME
 
 ### Exercise 2B
 
-Design a query to `SELECT` foods with FoodIDs up to __and including_ 7.
+Design a query to `SELECT` foods with FoodIDs up to __and including__ 7.
 
 ### Exercise 2C
 
@@ -49,26 +49,73 @@ Use the condition `FoodDescription = 'Corn fritter'` to `SELECT` only the food w
 
 ## Exercise 3: Matching text with `LIKE`
 ### Exercise 3A
+Create a query to retrieve (`SELECT`) data that contains the word `apple` _anywhere_ in its `FoodDescription` column.
 
 ### Exercise 3B
-
+Create a query to retrieve data from `FoodGroupID =‌ 19` (Sweets) whose `FoodDescription` _starts with_ `dessert`.
 
 ## Exercise 4: `ORDER BY`
+*Use this query as a starting point 👇:*
+```sql
+SELECT FoodID, FoodGroupID, FoodSourceID, FoodDescription
+FROM FOOD_NAME
+WHERE FoodDescription LIKE "%apple%";
+```
 ### Exercise 4A
-
+Reuse the query with `LIKE` (above) to sort retrieved data by `FoodID`, from _highest to lowest_.
 ### Exercise 4B
+Reuse the query with `LIKE` (above) to Sort retrieved data in ascending order on `FoodDescription`.
 
 ## Exercise 5: `GROUP BY`
+*How can we use `GROUP BY` determine how many foods exist in each food group? What function should we use? What column should we use for grouping?*
+ 
+Modify the query below to use an SQL function and a `GROUP BY` clause to display the number of foods in each food group (i.e., for each `FoodGroupID`).
+
+```sql
+SELECT FoodGroupID 
+FROM FOOD_NAME
+```
+
+### Hints
+* The `COUNT(*)` function can be used to count the number of data entries (*rows*) that have been included in a group.
 
 ## Exercise 6: `JOIN`
 
+In the left pane of the SQLite IDE, expand each of the following tables to view their columns:
+1. `NUTRIENT_NAME`
+2. `NUTRIENT_AMOUNT`
+__Which column do they have in common that would allow us to `JOIN` them on matching values?__
+
+Write a query to join the `NUTRIENT_NAME` and `NUTRIENT_AMOUNT` tables to get the nutrient breakdown (nutrient *names* and nutrient *values*) for food ID `20` (brie cheese).
+
 ## Exercise 7: Table aliases
+
+Rewrite the query from `EXERCISE 6` to use aliases `nn` and `na` for the `NUTRIENT_NAME` and `NUTRIENT_AMOUNT` tables.
 
 ## Stretch Exercise(s)
 ### More than one `JOIN`
+Let's get a bit more practice joining tables:
+1. Take a look at the `FOOD_NAME`, `REFUSE_AMOUNT` and `REFUSE_NAME` tables
+2. How can these tables be joined?
+3. Select a food you like.
+4. Write a query to print the amounts of each type of refuse (waste) produced by a portion of that food.
+5. Each line should list: the __food name__; the __type of refuse__; and the __amount of refuse__.
 
 ## Challenge Problems
 ### Challenge 1: Critical groups
+
+Ms. Flamm Boyant, France's foremost food critic is visiting your city!
+She has heard of Canada's intriguing "food groups" and her request is simple. She requires:
+* A __list__ of the __food groups__ available (by name).
+* The __number__ of foods __in each group__.
+* The groups listed __from largest__ (most foods) __to smallest__.
+
+*Find her this data before she writes a bad review on social media!*
+
+#### Hints
+* Where can you find food group names? 
+* What function can you use to get the number of foods per group?
+* What 2 tables will you need to join in this query?
 
 ### Challenge 2: I want my greens!
 
